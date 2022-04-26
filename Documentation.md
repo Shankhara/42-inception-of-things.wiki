@@ -26,3 +26,9 @@ _"k3d is a wrapper of k3s but one of the apparent differences is that k3s deploy
 
 # Bonus Part
 - [Install Gitlab locally - Gitlab Docker Images](https://docs.gitlab.com/ee/install/docker.html)
+
+# Tips
+- use the precious `kubectl explain`
+- use `kubectl logs -f POD_NAME` to follow container behaviour
+- don't hesitate to increase the RAM amount of your Vagrant machines
+- increase the Storage space of your 42-xubuntu VM
