@@ -23,4 +23,6 @@ Advertising, in the context of computer networking, is the router characteristic
 # Part Three
 ## k3s vs k3d: What is the difference?
 _"k3d is a wrapper of k3s but one of the apparent differences is that k3s deploys a virtual machine-based Kubernetes cluster while k3d deploys Docker-based k3s Kubernetes clusters."_ [source](https://thechief.io/c/editorial/k3s-vs-k3d/)
+
+# Bonus Part
 - [Install Gitlab locally - Gitlab Docker Images](https://docs.gitlab.com/ee/install/docker.html)
